@@ -287,6 +287,7 @@ html,body{overflow-x:clip}
   .stg *{animation:none!important;transition:none!important}
   .rail li{color:var(--ink)}.rail li::after{width:100%}
 }
+@media(max-width:560px){.nav-links .btn-gold{display:none}}
 </style>
 </head>
 <body>
@@ -298,6 +299,7 @@ html,body{overflow-x:clip}
     <a class="hide-s" href="#how">How it works</a>
     <a class="hide-s" href="#status">Status</a>
     <a class="btn btn-gold" href="https://bwalletx.com/get">Get bWalletX</a>
+    <span data-bwx-connect></span>
   </nav>
 </header>
 
@@ -510,5 +512,7 @@ tm=setTimeout(function(){i=(i+1)%T.length;if(vis)step();else tm=null},t[1])}
 if('IntersectionObserver' in window)new IntersectionObserver(function(e){vis=e[0].isIntersecting;if(vis&&!tm)step()}).observe(s);
 step()})();
 </script>
+<script src="/vendor/bwalletx-connect/bwalletx-connect-0.9.6.global.js" integrity="sha384-JrKn6rkN1OZdks1REhAFsoneBi8zSLiwgQm3P+s6CSuhhu5HPenFkKMbSnUS8FPU"></script>
+<script src="/bwx-connect.js"></script>
 </body>
 </html>
