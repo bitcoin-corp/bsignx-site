@@ -289,11 +289,31 @@ html,body{overflow-x:clip}
 }
 @media(max-width:560px){.nav-links .btn-gold{display:none}}
 </style>
+<style>
+/* The top of the page: bofficex-menu/hero/build.py, the same on every app's site. */
+.bh{--c:#f4f4f2;--l:#fff;--k:#000;--h:'Space Grotesk',system-ui,sans-serif;position:relative;overflow:hidden;isolation:isolate;padding:0;background:#000;border:0;border-bottom:1px solid #1c1d21}
+.bh-in{position:relative;display:grid;grid-template-columns:minmax(0,1fr) 420px;gap:36px;align-items:center;max-width:1240px;margin:0 auto;padding:70px 24px 104px;box-sizing:border-box}
+.bh h1{display:flex;align-items:baseline;margin:0;max-width:none;color:var(--c);font:700 clamp(76px,12.4vw,168px)/.86 var(--h);letter-spacing:-.055em;text-transform:none;white-space:nowrap}
+.bh h1 svg{flex:none;width:auto;height:1.07em;margin-right:.03em;translate:0 .1em}
+.bh h1 span{display:block;padding:0 .06em .16em 0;margin-bottom:-.16em;background:linear-gradient(100deg,var(--c) 18%,var(--l) 68%,#fff);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent}
+.bh .bh-line{margin:40px 0 0;max-width:none;color:#f5f3ee;font:700 clamp(32px,3.6vw,46px)/1.04 var(--h);letter-spacing:-.04em}
+.bh .bh-lede{margin:16px 0 28px;max-width:470px;color:#d6d3ca;font-size:18px;line-height:1.6;text-align:left}
+.bh .bh-acts{display:flex;flex-wrap:wrap;gap:12px;margin:0}
+.bh .bh-acts a{display:inline-flex;align-items:center;min-height:50px;padding:0 22px;border-radius:99px;box-sizing:border-box;color:#fff;background:rgba(0,0,0,.45);box-shadow:inset 0 0 0 1px #5b5952;font:700 16px/1 var(--h);letter-spacing:-.01em;text-decoration:none;white-space:nowrap}
+.bh .bh-acts a:hover{background:#1b1c20}.bh .bh-acts a:first-child{color:var(--k);background:var(--c);box-shadow:0 8px 34px -10px var(--c)}.bh .bh-acts a:first-child:hover{background:var(--l)}
+.bh a:focus-visible{outline:2px solid #fff;outline-offset:3px}
+.bh .bh-hint{margin:18px 0 0;max-width:470px;color:#b3b0a6;font-size:14.5px;line-height:1.5;text-align:left}.bh .bh-hint a{color:#fff}
+.bh-art{position:relative;isolation:isolate;align-self:end;margin-top:96px;min-width:0}.bh-art>*{position:relative}
+.bh .bh-b{position:absolute;z-index:-1;left:calc(50% + 96px);top:-96px;width:auto;height:980px;color:var(--c)}.bh-art>.bh-s{display:none}
+@media(max-width:1020px){.bh-in{grid-template-columns:minmax(0,1fr);gap:12px;padding:44px 16px 72px}.bh h1{font-size:clamp(48px,23vw,168px)}.bh .bh-line{margin-top:28px}.bh-art{max-width:440px;margin-top:112px}.bh .bh-b{display:none}.bh-art>.bh-s{position:absolute;display:block;z-index:-1;left:0;top:-84px;width:min(100vw,520px);height:auto;color:var(--c)}}
+.brand svg.bh-m,.xs-brand svg.bh-m{width:22px;height:30px;color:#f4f4f2}
+.bh .flm{max-width:none;padding-bottom:14px;border-radius:24px;background:#0a0b0d}.bh .flm::before{display:none}.bh .flm .rail{padding-left:14px;padding-right:14px}.bh h1 em{font-style:normal;-webkit-text-fill-color:#f5b800}
+</style>
 </head>
 <body>
 <aside class="bwx-strip" aria-label="bWalletX"><a href="https://bwalletx.com"><svg viewBox="23 8 74 100" aria-hidden="true" focusable="false"><defs><linearGradient id="bwx-g" gradientUnits="userSpaceOnUse" x1="0" y1="12" x2="0" y2="105"><stop offset="0" stop-color="#FFE58A"/><stop offset=".55" stop-color="#FFD24D"/><stop offset="1" stop-color="#C98F00"/></linearGradient><mask id="bwx-m"><rect width="140" height="140" fill="#fff"/><circle cx="60" cy="72" r="15" fill="#000"/></mask></defs><g fill="url(#bwx-g)" mask="url(#bwx-m)"><polygon points="45,12 45,76 27,76 27,30"/><circle cx="60" cy="72" r="33"/></g></svg><span>Part of <b>bWalletX</b></span><span class="bwx-go" aria-hidden="true">&rarr;</span></a></aside>
 <header class="wrap nav">
-  <a class="brand" href="/" aria-label="bSignX home"><img src="/logo.svg" alt="" width="22" height="30"><span>bSign<span class="gold">X</span></span></a>
+  <a class="brand" href="/" aria-label="bSignX home"><svg class="bh-m" viewBox="27 12 66 93" aria-hidden="true" focusable="false"><path fill="currentColor" fill-rule="evenodd" d="M45 12V42.6A33 33 0 1 1 27 72V30ZM60 57a15 15 0 1 0 0 30a15 15 0 0 0 0-30Z"/></svg><span>bSign<span class="gold">X</span></span></a>
   <nav class="nav-links" aria-label="Main">
     <a class="hide-s" href="#new">What's new</a>
     <a class="hide-s" href="#how">How it works</a>
@@ -304,19 +324,17 @@ html,body{overflow-x:clip}
 </header>
 
 <main>
-<div class="wrap hero">
-  <div>
-    <p class="eyebrow">bSignX · built on bWalletX</p>
-    <h1>Say it.<br>Sign it.<br><span>Swap it.</span></h1>
-    <p class="lede">Tell b the deal out loud and b writes the contract. Sign it with your finger on your phone, a real signature like ink on paper. Then it is sealed, encrypted, on chain, and tokens swap for cash in one transaction.</p>
-    <div class="ctas">
-      <a class="btn btn-gold" href="https://www.bchatx.com">Start in bChatX</a>
-      <a class="btn btn-ghost" href="#how">How it works</a>
+<section class="bh" id="top">
+  <svg class="bh-b" viewBox="27 12 66 93" aria-hidden="true" focusable="false"><path fill="currentColor" fill-rule="evenodd" d="M45 12V42.6A33 33 0 1 1 27 72V30ZM60 57a15 15 0 1 0 0 30a15 15 0 0 0 0-30Z"/></svg>
+  <div class="bh-in">
+    <div>
+      <h1 aria-label="bSignX"><svg viewBox="27 12 66 93" aria-hidden="true" focusable="false"><path fill="currentColor" fill-rule="evenodd" d="M45 12V42.6A33 33 0 1 1 27 72V30ZM60 57a15 15 0 1 0 0 30a15 15 0 0 0 0-30Z"/></svg><span>Sign<em>X</em></span></h1>
+      <p class="bh-line">Say it. Sign it.<br>Swap it.</p>
+      <p class="bh-lede">Tell b the deal out loud and b writes the contract. Sign it with your finger on your phone, a real signature like ink on paper. Then it is sealed, encrypted, on chain, and tokens swap for cash in one transaction.</p>
+      <div class="bh-acts"><a href="https://www.bchatx.com">Start in bChatX</a><a href="#how">How it works</a></div>
+      <p class="bh-hint">Signing and sealing work <span class="ink">today</span>. Counteroffer versions and voice drafting are <span class="ink">coming</span>.</p>
     </div>
-    <p class="hint">Signing and sealing work <span class="ink">today</span>. Counteroffer versions and voice drafting are <span class="ink">coming</span>.</p>
-  </div>
-
-  <div class="flm">
+    <div class="bh-art"><svg class="bh-s" viewBox="27 12 66 93" aria-hidden="true" focusable="false"><path fill="currentColor" fill-rule="evenodd" d="M45 12V42.6A33 33 0 1 1 27 72V30ZM60 57a15 15 0 1 0 0 30a15 15 0 0 0 0-30Z"/></svg><div class="flm">
     <div class="stg" data-s="7" role="img" aria-label="Animation of a fictional deal. You say: draft a logo commission for $sam, 450 dollars, 14 days. b writes the contract. It goes to $sam, who sends back a COUNTEROFFER raising the price from 400 to 450 dollars, and the agreed version goes back across. Both sign with a finger, like ink on paper. The contract is sealed and encrypted into a block on chain while tokens and cash swap in one transaction.">
       <div class="ph a"><div class="scr"><span class="who">You</span>
         <div class="ly l-voice"><span class="lbl">b IS LISTENING</span><div class="mic"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><p class="tx" data-say="Draft a logo commission for $sam, $450, 14 days."></p></div>
@@ -343,8 +361,9 @@ html,body{overflow-x:clip}
       <li data-b="4">Sign it<span>finger, like ink</span></li>
       <li data-b="5">Swap it<span>on chain</span></li>
     </ol>
+  </div></div>
   </div>
-</div>
+</section>
 
 <section id="new">
   <div class="wrap">
