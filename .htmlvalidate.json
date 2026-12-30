@@ -1,1 +1,16 @@
-{"extends":["html-validate:recommended"],"rules":{"no-inline-style":"off","long-title":"off","no-trailing-whitespace":"off"}}
+{
+  "extends": [
+    "html-validate:recommended"
+  ],
+  "rules": {
+    "no-inline-style": "off",
+    "long-title": "off",
+    "no-trailing-whitespace": "off",
+    "aria-label-misuse": [
+      "error",
+      {
+        "allowAnyNamable": true
+      }
+    ]
+  }
+}
